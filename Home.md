@@ -1,0 +1,1 @@
+Loyihani o'zingizga ko'chirish uchun fork qiling va kompga clone qilvoling. Innankeyin, agar biron o'zgartirishni taklif qilmoqchi bo'lsangiz, alohida branchdan pull request yuboring.
